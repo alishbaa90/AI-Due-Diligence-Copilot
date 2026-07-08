@@ -1,0 +1,3209 @@
+[
+  {
+    "record_id": "096bc60a-1f6a-4bf0-9a86-a2aa9de17809",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Non-current assets"
+  },
+  {
+    "record_id": "22cafff8-f74a-46da-a060-b3cf0f28e7dd",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Property and equip ment",
+    "Note": "6",
+    "2025": "3,423,004,419",
+    "2024": "3,402,587,193"
+  },
+  {
+    "record_id": "1a4adf91-4d32-4bc6-b9f6-3d0d84b2e71a",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Intangibles",
+    "Note": "7",
+    "2025": "275,967,126",
+    "2024": "109,615,749"
+  },
+  {
+    "record_id": "756d5d56-1739-4de6-a42d-4cba93f268a3",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Long term investme nts",
+    "Note": "8",
+    "2025": "11,754,701,731",
+    "2024": "8,218,812,981"
+  },
+  {
+    "record_id": "0e78a609-64ee-49ef-9881-5380e7ed1d28",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Right-of-use assets",
+    "Note": "9",
+    "2025": "382,197,497",
+    "2024": "358,738,999"
+  },
+  {
+    "record_id": "dfc94efa-e474-46ef-9fe8-456440948dcd",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Long term loans",
+    "Note": "10",
+    "2025": "565,933,316",
+    "2024": "613,818,425"
+  },
+  {
+    "record_id": "7d357ca4-0e15-4ec6-8290-c4ef1d8d346a",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Deferred employee benefits",
+    "Note": "11",
+    "2025": "156,902,648",
+    "2024": "203,253,649"
+  },
+  {
+    "record_id": "67d51d0d-4903-4787-988d-a934bf0f933f",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Long term deposits",
+    "Note": "12",
+    "2025": "85,290,200",
+    "2024": "74,061,160"
+  },
+  {
+    "record_id": "041be92d-604a-47a4-af35-199819ee61c5",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "",
+    "2025": "16,643,996,937",
+    "2024": "12,980,888,156"
+  },
+  {
+    "record_id": "ee85bc6c-2e7b-4a0f-8488-b8c4ea1fdcab",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Current assets"
+  },
+  {
+    "record_id": "2faa64d0-e7fd-4346-b64d-2c2aec714c42",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Contract assets",
+    "Note": "13",
+    "2025": "2,568,422,732",
+    "2024": "1,580,821,570"
+  },
+  {
+    "record_id": "68e21ead-8c69-4f73-a5d3-21221b7fff08",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Trade debts",
+    "Note": "14",
+    "2025": "21,581,220,402",
+    "2024": "20,281,646,836"
+  },
+  {
+    "record_id": "130f6a9c-4ae6-4ca0-9a1b-07613b6c4d8b",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Loans, advances an d other receiva bles",
+    "Note": "15",
+    "2025": "2,466,088,692",
+    "2024": "3,117,237,351"
+  },
+  {
+    "record_id": "23e3e557-142b-455d-ac6f-e767ecb1590c",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Current portion of d eferred employ ee benefits",
+    "2025": "89,612,845",
+    "2024": "86,166,964"
+  },
+  {
+    "record_id": "896a8e08-7e6d-4cbc-b92e-043823e90d31",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Trade deposits and short term pre payments",
+    "Note": "16",
+    "2025": "400,680,235",
+    "2024": "522,190,767"
+  },
+  {
+    "record_id": "ebfd346f-1273-473a-9495-054382157873",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Income tax refunds due from the g overnment",
+    "2025": "663,651,987",
+    "2024": "433,406,999"
+  },
+  {
+    "record_id": "054d4cbf-25f8-4aaf-a321-cbedb34fa48d",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Derivative financial instruments -",
+    "2024": "10,986,607"
+  },
+  {
+    "record_id": "31cacc76-41e5-4503-8392-aaec1578be0c",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Short term investm ents",
+    "Note": "17",
+    "2025": "4,820,149,989",
+    "2024": "2,941,777,167"
+  },
+  {
+    "record_id": "b87dd29d-0f6b-4671-8f36-6b61b0848e91",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Cash and bank bal ances",
+    "Note": "18",
+    "2025": "2,795,747,449",
+    "2024": "1,489,699,594"
+  },
+  {
+    "record_id": "1e424f07-75a5-4365-b63d-31b1d2807639",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "",
+    "2025": "35,396,560,938",
+    "2024": "30,452,947,248"
+  },
+  {
+    "record_id": "aeca1d82-ef5d-463d-9ac3-6421341dbd9c",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "TOTAL ASSETS",
+    "2025": "52,040,557,875",
+    "2024": "43,433,835,404"
+  },
+  {
+    "record_id": "9707bb1d-eb46-4bbd-8955-e597142042c8",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "EQUITY AND LIABILIT IES"
+  },
+  {
+    "record_id": "0a463277-8187-47d6-8992-b5a9d75292aa",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Share capital and r eserves"
+  },
+  {
+    "record_id": "b7777383-7821-4d5a-94d4-df0661a041ea",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Authorized share ca pital"
+  },
+  {
+    "record_id": "405351b5-039a-424c-8b78-fb7096e709f1",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "2,000,000,000 (Dece mber 31, 2024: 2,000,000,000) ordinary"
+  },
+  {
+    "record_id": "49c1ef3b-051b-4894-8ff3-f2901c1df0c8",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "shares of Rs 2 each (December 31, 2024: Rs 2 each)",
+    "2025": "4,000,000,000",
+    "2024": "4,000,000,000"
+  },
+  {
+    "record_id": "a17ea89f-4313-414d-9616-256d57044a80",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Issued, subscribed and paid-up sh are capital",
+    "Note": "19",
+    "2025": "2,946,808,869",
+    "2024": "2,929,861,489"
+  },
+  {
+    "record_id": "8c21f081-7d91-4b62-bba7-b7021bd0ce9f",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Capital reserves",
+    "Note": "20",
+    "2025": "7,144,723,191",
+    "2024": "6,200,077,327"
+  },
+  {
+    "record_id": "a22fa766-de95-4fe5-830e-0438eb0ed640",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Revenue reserve: Un -appropriated profit",
+    "2025": "30,013,914,860",
+    "2024": "23,753,597,914"
+  },
+  {
+    "record_id": "b28d938c-4664-46a5-b119-6a091fef41e1",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "",
+    "2025": "40,105,446,920",
+    "2024": "32,883,536,730"
+  },
+  {
+    "record_id": "7b1e2a90-19b2-4a6f-88b7-73c00ae3c9d5",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Non-current liabilit ies"
+  },
+  {
+    "record_id": "82b5289c-4c39-4e4f-87f7-e03446a1e697",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Lease liabilities",
+    "Note": "22",
+    "2025": "285,832,136",
+    "2024": "292,081,761"
+  },
+  {
+    "record_id": "881d589c-346a-43a4-81dd-c32cdd2c7a46",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "",
+    "2025": "285,832,136",
+    "2024": "292,081,761"
+  },
+  {
+    "record_id": "0b319802-4b84-4b5e-babf-9f42aa9cbe9f",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Current liabilities"
+  },
+  {
+    "record_id": "2a38d829-6a85-42a2-a2fc-f67060e83069",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Trade and other pa yables",
+    "Note": "23",
+    "2025": "7,998,372,352",
+    "2024": "7,624,334,966"
+  },
+  {
+    "record_id": "69699f99-8f7e-48ba-a281-5864766aee16",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Unclaimed dividend",
+    "2025": "37,698,807",
+    "2024": "30,322,411"
+  },
+  {
+    "record_id": "a86629b3-a445-4448-9a8e-e7d4cb150aa8",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Contract liabilities",
+    "Note": "24",
+    "2025": "1,015,561,965",
+    "2024": "1,148,760,424"
+  },
+  {
+    "record_id": "019fcfe9-0aa6-4a0c-8fb3-82577cecbb21",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Short term borrowin gs",
+    "Note": "25",
+    "2025": "2,415,460,379",
+    "2024": "1,289,195,083"
+  },
+  {
+    "record_id": "a879826e-dc60-41bf-81d6-a09bbebb2445",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Derivative financial instruments -",
+    "2024": "1,461,010"
+  },
+  {
+    "record_id": "2c3c5f76-077c-44f1-bb68-22f057953fcb",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Current portion of lo ng term advan ces",
+    "Note": "21",
+    "2025": "2,026,211",
+    "2024": "5,171,459"
+  },
+  {
+    "record_id": "351a856d-a593-4c7b-8a2e-30aac00ece23",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "Current portion of le ase liabilities",
+    "Note": "22",
+    "2025": "180,159,105",
+    "2024": "158,971,560"
+  },
+  {
+    "record_id": "d9c6381c-11e6-461f-bf41-2b43644254b4",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "",
+    "2025": "11,649,278,819",
+    "2024": "10,258,216,913"
+  },
+  {
+    "record_id": "2ad5fba2-1632-42e5-823c-2c036e5ebcbf",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "TOTAL EQUITY AND L IABILITIES",
+    "2025": "52,040,557,875",
+    "2024": "43,433,835,404"
+  },
+  {
+    "record_id": "bc564841-6784-488f-8403-a5e0853553c9",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "CONTINGENCIES AN D COMMITMENT S",
+    "2024": "26"
+  },
+  {
+    "record_id": "cf090787-d962-4299-9194-afb0415b98d9",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Financial Position (Unconsolidated)",
+    "line_item": "The annexed notes 1 to 45 form an integral part of these unconsolidate d financial statem ents."
+  },
+  {
+    "record_id": "4cf8950c-9f96-4718-b9bf-8eec258ffab9",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "Revenue from contracts with customers - net",
+    "5": "27",
+    "value_2": "44,230,607,495",
+    "value_3": "38,526,983,552"
+  },
+  {
+    "record_id": "7d833ffe-ad62-4d1e-8d4f-5f7e1873932b",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "Cost of revenu e",
+    "5": "28",
+    "value_2": "(32,390,603,463)",
+    "value_3": "(28,843,675,290)"
+  },
+  {
+    "record_id": "e07221ee-dbd4-4c53-b9c4-ed3f22f0f7f6",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "Gross profit",
+    "value_1": "11,840,004,032",
+    "value_2": "9,683,308,262"
+  },
+  {
+    "record_id": "36b3d5da-1aea-49ad-8eaf-e6985491ba1a",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "Selling and dis tribution expenses",
+    "5": "29",
+    "value_2": "(1,003,190,476)",
+    "value_3": "(748,429,704)"
+  },
+  {
+    "record_id": "4d7256a5-36f9-4140-a81e-f466b635f616",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "Administrative expenses",
+    "5": "30",
+    "value_2": "(2,734,730,817)",
+    "value_3": "(2,511,514,952)"
+  },
+  {
+    "record_id": "f32df352-5dca-47c1-94c7-4e8062ec8083",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "Research and development expenditure",
+    "5": "31",
+    "value_2": "(79,605,720)",
+    "value_3": "(97,792,250)"
+  },
+  {
+    "record_id": "03269825-8871-4986-b07f-41d2b3a8109b",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "Impairment lo sses on financial assets",
+    "5": "32",
+    "value_2": "(371,698,020)",
+    "value_3": "(605,195,928)"
+  },
+  {
+    "record_id": "08603b7f-78df-4a16-bbff-4751ffb2fa23",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "",
+    "value_1": "(4,189,225,033)",
+    "value_2": "(3,962,932,834)"
+  },
+  {
+    "record_id": "dcdcb55a-5c71-43c6-9a51-ad96c37275d6",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "Operating pro fit",
+    "value_1": "7,650,778,999",
+    "value_2": "5,720,375,428"
+  },
+  {
+    "record_id": "56823340-b857-43ff-8072-562a99ab7b77",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "Other income",
+    "5": "33",
+    "value_2": "1,024,420,307",
+    "value_3": "916,478,125"
+  },
+  {
+    "record_id": "0d05dd62-235a-4141-a7be-768dd9a97612",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "Finance costs",
+    "5": "34",
+    "value_2": "(131,939,347)",
+    "value_3": "(235,179,969)"
+  },
+  {
+    "record_id": "db46e94a-536b-42a4-b532-9eb0950cbed7",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "Profit before t axation and levy",
+    "value_1": "8,543,259,959",
+    "value_2": "6,401,673,584"
+  },
+  {
+    "record_id": "2933e290-3ea5-4724-b868-d74c46346270",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "Levy",
+    "5": "35.1",
+    "value_2": "(410,733,911)",
+    "value_3": "(187,366,105)"
+  },
+  {
+    "record_id": "c070aa7e-b83c-4c83-8f55-ad78410bfdf2",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "Profit before t axation",
+    "value_1": "8,132,526,048",
+    "value_2": "6,214,307,479"
+  },
+  {
+    "record_id": "faade961-f967-4c87-9afa-1c3e10ce8f0b",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "Taxation",
+    "5": "35.2",
+    "value_2": "(113,512,203)",
+    "value_3": "(99,010,303)"
+  },
+  {
+    "record_id": "fd870d83-1eb7-4240-9920-429a8a7b7662",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "Profit for the y ear",
+    "value_1": "8,019,013,845",
+    "value_2": "6,115,297,176"
+  },
+  {
+    "record_id": "99a199c4-bdfc-4164-adee-a5aa45a1d562",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "Earnings per s hare (Restated)"
+  },
+  {
+    "record_id": "7971ad33-e040-40a7-adbc-667fb38833ed",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "-Basic",
+    "5": "39",
+    "value_2": "5.46",
+    "value_3": "4.19"
+  },
+  {
+    "record_id": "3ebb84fb-8571-4d93-a313-b463c379b5b0",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "-Diluted",
+    "5": "39.1",
+    "value_2": "5.41",
+    "value_3": "4.16"
+  },
+  {
+    "record_id": "f9e58d2f-308a-4227-bbe2-8a215d3820e9",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Profit or Loss (Unconsolidated)",
+    "line_item": "The annexed n otes 1 to 45 form an integral part of these unconsolidated financial state ments."
+  },
+  {
+    "record_id": "b018d5b8-de70-4190-b18f-fe685bf1f1cf",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Comprehensive Income (Unconsolidated)",
+    "line_item": "Other comprehensive income:"
+  },
+  {
+    "record_id": "1786f7eb-da8c-4d45-8bd4-eb71d160b123",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Comprehensive Income (Unconsolidated)",
+    "line_item": "Items that may be reclassified subsequently to profit or loss - -"
+  },
+  {
+    "record_id": "fb752d09-dbf8-4f3b-bd1b-9a45d5aa28f1",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Comprehensive Income (Unconsolidated)",
+    "line_item": "Items that will not be reclassified subsequently to profit or loss - -"
+  },
+  {
+    "record_id": "d57cb3b4-937c-4cf8-8da7-501fe44d6342",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Comprehensive Income (Unconsolidated)",
+    "line_item": "- -"
+  },
+  {
+    "record_id": "fdfecc4d-4a93-4dec-bc92-eaed53a470eb",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Comprehensive Income (Unconsolidated)",
+    "line_item": "Total comprehensive income for the year",
+    "8,019,013,845": "8,019,013,845",
+    "6,115,297,176": "6,115,297,176"
+  },
+  {
+    "record_id": "c4c4b218-dd06-497f-b485-c1e9a49303cc",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Comprehensive Income (Unconsolidated)",
+    "line_item": "The a nnexed notes 1 to 45 form an integral part of these unconsolidated financial stateme nts."
+  },
+  {
+    "record_id": "5a84a277-1b3a-4cc5-b531-5de666311265",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "For the year E nd ed December 31, 2025"
+  },
+  {
+    "record_id": "c618bbae-dccf-4930-962d-e5e070d1a8d1",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "Issued, Capital res erves Revenue\nreserve"
+  },
+  {
+    "record_id": "93df4c63-82b8-4e8e-b5d1-892f96f495bd",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "subscribe\nand paid-u d\np\nShare Employee Un-appropriated Total equity"
+  },
+  {
+    "record_id": "d17f729d-40c8-4896-8688-7f16ca145c46",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "share\ncapital premium compensation\nreserve profit"
+  },
+  {
+    "record_id": "bee62964-2df1-4905-b07f-46c7242e181a",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "Balance as at January 01 89 4,904,476,367",
+    "tement of": ", 2024",
+    "Changes in": "2,914,213,9",
+    "Equity": "507,516,180",
+    "value_4": "19,387,321,138",
+    "value_5": "27,713,527,674"
+  },
+  {
+    "record_id": "be566e2b-e7b5-45df-9152-1beb7c769d0d",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "Profit for the y ear - - -",
+    "value_1": "6,115,297,176",
+    "value_2": "6,115,297,176"
+  },
+  {
+    "record_id": "314b9a83-2c75-4602-b8e9-ed9d51212921",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "Other compre hensive inc ome - - - - -"
+  },
+  {
+    "record_id": "bef64e5b-a6df-4b18-a97a-2191a231af0a",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "Transactions with owner s"
+  },
+  {
+    "record_id": "a5dd3690-0df5-48fa-8ea3-8a29afb89767",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "Exercise of sha re options 00 529,499,914 -",
+    "Equity": "15,647,5",
+    "value_2": "(188,017,344)",
+    "value_3": "357,130,070"
+  },
+  {
+    "record_id": "586ade1e-8784-464b-9057-6769da6c9f33",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "Share based p ayments for the ye ar - - -",
+    "value_1": "446,602,210",
+    "value_2": "446,602,210"
+  },
+  {
+    "record_id": "3a04689e-3753-46fd-a744-9ee8d0dd68ff",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "Final dividend f or the year e nded Decem ber 31,"
+  },
+  {
+    "record_id": "ee7bb3a4-85a5-425d-8817-823ba8f5b3df",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "2023 at the rat e of Rs 6 per share (pre s plit) - - -",
+    "value_1": "(1,749,020,400)",
+    "value_2": "(1,749,020,400)"
+  },
+  {
+    "record_id": "d2de28e6-9b7c-49d7-af87-06ca158f6d66",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "00 529,499,914",
+    "Changes in": "15,647,5",
+    "Equity": "258,584,866",
+    "value_3": "(1,749,020,400)",
+    "value_4": "(945,288,120)"
+  },
+  {
+    "record_id": "51398d1d-726d-4614-a0c5-176b04e580aa",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "Balance as at December 31, 202 89 5,433,976,281",
+    "tement of": "4",
+    "Changes in": "2,929,861,4",
+    "Equity": "766,101,046",
+    "value_4": "23,753,597,914",
+    "value_5": "32,883,536,730"
+  },
+  {
+    "record_id": "e4bc3fa2-1723-4db2-8cd1-0dca2783a168",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "Profit for the y ear - - -",
+    "value_1": "8,019,013,845",
+    "value_2": "8,019,013,845"
+  },
+  {
+    "record_id": "cb204b26-352d-43f4-8609-c5d1a8caae95",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "Other compre hensive inc ome - - - - -"
+  },
+  {
+    "record_id": "9673c00a-2a15-4995-b174-8700f01cdcb0",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "Transactions with owner s"
+  },
+  {
+    "record_id": "ca9899c8-c3ce-4d5b-aa3c-a1f6c5ea9040",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "Exercise of sha re options 80 864,672,784 -",
+    "Equity": "16,947,3",
+    "value_2": "(303,815,014)",
+    "value_3": "577,805,150"
+  },
+  {
+    "record_id": "cfa80632-7c8f-4827-beb7-5fc2a39dc5d6",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "Share based p ayments for the ye ar - - -",
+    "value_1": "383,788,094",
+    "value_2": "383,788,094"
+  },
+  {
+    "record_id": "8726c6b3-5887-4584-a198-ec957bec719e",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "Final dividend f or the year e nded Decem ber 31,"
+  },
+  {
+    "record_id": "dd54eecb-6c8c-4e80-9abf-51bb9a30e865",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "2024 at the rat e of Rs 6 per share (pre s plit) - - -",
+    "value_1": "(1,758,696,899)",
+    "value_2": "(1,758,696,899)"
+  },
+  {
+    "record_id": "cad3944e-3dc0-4ccd-999e-7c8b552ad70f",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "80 864,672,784",
+    "Changes in": "16,947,3",
+    "Equity": "79,973,080",
+    "value_3": "(1,758,696,899)",
+    "value_4": "(797,103,655)"
+  },
+  {
+    "record_id": "1d842547-2cd5-4f27-9b30-edd5e403a250",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "Balance as at December 31, 202 69 6,298,649,065",
+    "tement of": "5",
+    "Changes in": "2,946,808,8",
+    "Equity": "846,074,126",
+    "value_4": "30,013,914,860",
+    "value_5": "40,105,446,920"
+  },
+  {
+    "record_id": "f9a956aa-20ec-4f3d-baa1-23d609776ade",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "The annexed n otes 1 to 45 form an int egral part of these unc onsolidated financial statements."
+  },
+  {
+    "record_id": "7bf884e6-04d1-4766-96e4-40c79e173e1c",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "CHAIRMAN) (CHIEF EX ECUTIVE OFFICER) (CHIEF FIN ANCIAL OFFIC"
+  },
+  {
+    "record_id": "f7d1dc14-d5e3-45a2-a358-b1e05a95e408",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Changes in Equity (Unconsolidated)",
+    "line_item": "AANNNNUUAALL RREEPPOORRTT 2200",
+    "value_1": "2255"
+  },
+  {
+    "record_id": "85d6e02c-3409-44e2-bc6c-f21837eeedd2",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "OPERATING A C TIVITIES"
+  },
+  {
+    "record_id": "fe3d1e7f-01db-44af-a707-13fbafd7ccaa",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Profit before t a xation",
+    "value_1": "8,132,526,048",
+    "value_2": "6,214,307,479"
+  },
+  {
+    "record_id": "bcf78b13-706f-463f-9565-ff0457f8d0c5",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Adjustments to reconcile profit before tax to net cash flows:"
+  },
+  {
+    "record_id": "7a5e74ff-07e3-4aa3-b5e3-17c6c0c54af1",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Levy",
+    "value_1": "35.1",
+    "value_2": "410,733,911",
+    "value_3": "187,366,105"
+  },
+  {
+    "record_id": "ab89998a-8625-4a43-87ce-7aa906d7fe91",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Depreciation o n property and equipm ent 6.1.3",
+    "value_1": "675,486,972",
+    "value_2": "748,284,738"
+  },
+  {
+    "record_id": "1919b229-44fb-4295-af7e-209699d21390",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Depreciation o n right-of- use assets",
+    "value_1": "9.2",
+    "value_2": "153,241,052",
+    "value_3": "151,354,255"
+  },
+  {
+    "record_id": "a1640b2a-f21e-42b2-a79b-0749dd8ecdc7",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Amortization o f intangibl es",
+    "value_1": "7.4",
+    "value_2": "17,839,176",
+    "value_3": "3,361,678"
+  },
+  {
+    "record_id": "17b86bec-5d24-46a6-bcc4-b3df8636e57d",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Amortization o f deferred employee be nefits",
+    "value_1": "11",
+    "value_2": "85,686,556",
+    "value_3": "84,029,657"
+  },
+  {
+    "record_id": "13afe72f-446f-417e-9456-d91688850a98",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Gain on deriv a tive financ ial instrumen ts",
+    "value_1": "(10,986,607)",
+    "value_2": "(19,484,138)"
+  },
+  {
+    "record_id": "983600ca-4f0f-4840-bcf5-17604ecda303",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Provision for on erous con tract",
+    "value_1": "27,000,985",
+    "value_2": "3,913,148"
+  },
+  {
+    "record_id": "3ca9d4ad-b37a-4047-9587-25fdee38e4b8",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Share based p ayment ex pense",
+    "value_1": "278,108,105",
+    "value_2": "340,739,969"
+  },
+  {
+    "record_id": "431a80b9-c406-4dd3-9a19-a77e99a9603b",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Impairment l os ses on fin ancial assets"
+  },
+  {
+    "record_id": "cea41de7-4fb7-42b6-9731-47da7d0df3d3",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "\u2022 contract a ssets - un secured",
+    "value_1": "32",
+    "value_2": "227,057,806",
+    "value_3": "17,672,786"
+  },
+  {
+    "record_id": "8924ba47-e88a-4b6f-a6c3-0e7afd88876d",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "\u2022 trade de bt s - unsec ured",
+    "value_1": "32",
+    "value_2": "(7,703,682)",
+    "value_3": "200,329,857"
+  },
+  {
+    "record_id": "f2dc7b3b-48d5-4d40-8737-afe860211212",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "\u2022 Loans, a dv ances an d other receiv ables",
+    "value_1": "32",
+    "value_2": "150,343,896",
+    "value_3": "382,773,285"
+  },
+  {
+    "record_id": "00e3547e-b202-4b2f-af79-99b14480c34c",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "\u2022 Security d eposits",
+    "value_1": "32",
+    "value_2": "2,000,000",
+    "value_3": "2,200,000"
+  },
+  {
+    "record_id": "da791248-dfed-44c7-b79c-357e4268d02f",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Finance cost s",
+    "value_1": "34",
+    "value_2": "131,939,347",
+    "value_3": "235,179,969"
+  },
+  {
+    "record_id": "93babbfd-da66-4ac6-b991-c5ab478c5747",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Gain on inves t ments clas sified as fair value through profit or loss",
+    "value_1": "33.1",
+    "value_2": "(191,068,602)",
+    "value_3": "(158,827,842)"
+  },
+  {
+    "record_id": "45cb6e5c-b917-41de-b2cc-6f7e9fca70b8",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Exchange (g ai n) / loss",
+    "value_1": "33",
+    "value_2": "(301,877,669)",
+    "value_3": "220,091,599"
+  },
+  {
+    "record_id": "740d8856-51de-44aa-8cc5-33dabe43cf8e",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Other Income"
+  },
+  {
+    "record_id": "4fe132ef-6c5c-459a-b1d7-1fd50c53864c",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "\u2022 Profit on d eposit acc ounts",
+    "value_1": "33",
+    "value_2": "(69,065,394)",
+    "value_3": "(73,167,567)"
+  },
+  {
+    "record_id": "3862953c-ed4e-460b-ad19-050cd5a668c9",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "\u2022 Profit on te rm depos it receipts an d sukuks",
+    "value_1": "33",
+    "value_2": "(7,087,562)",
+    "value_3": "(43,689,537)"
+  },
+  {
+    "record_id": "6918375a-5a11-43db-ab65-f9d134bf67a6",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "\u2022 Dividend i ncome on mutual funds",
+    "value_1": "33.1",
+    "value_2": "(7,082,909)",
+    "value_3": "(61,959,308)"
+  },
+  {
+    "record_id": "24d50ab7-99cf-4821-9660-eccba247eb92",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "\u2022 Interest on loan to re lated parties",
+    "value_1": "33",
+    "value_2": "(383,655,352)",
+    "value_3": "(759,731,402)"
+  },
+  {
+    "record_id": "604f75ef-91f0-4e65-96d8-fa78f785dce6",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "\u2022 Gain on di sposal of property and equipment",
+    "value_1": "6",
+    "value_2": "(30,481,573)",
+    "value_3": "(11,958,618)"
+  },
+  {
+    "record_id": "f1bcd10d-0fd8-472d-9cf1-12c6edb7eaf1",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "\u2022 Effect of di scounting of long term loans",
+    "value_1": "33",
+    "value_2": "(116,672,038)",
+    "value_3": "(122,019,708)"
+  },
+  {
+    "record_id": "288074c8-6945-40c4-8614-416d32f31828",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "\u2022 Effect of di scounting of long term security deposits",
+    "value_1": "33",
+    "value_2": "(3,946,806)",
+    "value_3": "(3,556,850)"
+  },
+  {
+    "record_id": "378e12f6-bc17-41b7-8794-71ad5db71a9a",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "",
+    "value_1": "(617,991,634)",
+    "value_2": "(1,076,082,990)"
+  },
+  {
+    "record_id": "d0a61b44-d1ad-4f11-833c-8c39d1014f52",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "",
+    "value_1": "1,029,809,612",
+    "value_2": "1,322,902,076"
+  },
+  {
+    "record_id": "4cb63a8e-916c-4472-bc5d-39dd4224af42",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Working cap it al change s"
+  },
+  {
+    "record_id": "8bb0109a-cac1-48b0-a347-e03f668d2cc5",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Long term de p osits",
+    "value_1": "(7,282,234)",
+    "value_2": "1,288,017"
+  },
+  {
+    "record_id": "2712af47-a2ee-4e99-87b0-2354a3a60f82",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Loans to emp lo yees - ne t",
+    "value_1": "80,805,182",
+    "value_2": "(133,216,515)"
+  },
+  {
+    "record_id": "74ce0019-83f3-48ea-a3dc-46ec132afae8",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Contract ass et s",
+    "value_1": "(1,214,658,968)",
+    "value_2": "243,255,739"
+  },
+  {
+    "record_id": "32dfe7e0-e8b6-47b7-8d43-3c408d4f0620",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Trade debts",
+    "value_1": "(917,730,951)",
+    "value_2": "(4,513,689,358)"
+  },
+  {
+    "record_id": "a7ca8965-3dea-4ad4-a7b0-4dc79ef8d014",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Advances an d other rece ivables",
+    "value_1": "869,517,049",
+    "value_2": "(663,517,492)"
+  },
+  {
+    "record_id": "9d5042d2-a07d-4de7-af51-1266c3a3fd17",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Trade deposi ts and short term prepay ments",
+    "value_1": "66,836,052",
+    "value_2": "(165,614,100)"
+  },
+  {
+    "record_id": "73711e4f-14c3-4aa0-ba5b-c5f07b8d8ea7",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Trade and ot he r payable s",
+    "value_1": "176,416,887",
+    "value_2": "1,876,007,232"
+  },
+  {
+    "record_id": "5d64c752-ee0b-4a29-81be-dd406bd58505",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Contract liab ili ties",
+    "value_1": "(133,198,459)",
+    "value_2": "1,072,651,565"
+  },
+  {
+    "record_id": "05c2164d-9fc2-4833-82df-5dc767fa9bc6",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "",
+    "value_1": "(1,079,295,442)",
+    "value_2": "(2,282,834,912)"
+  },
+  {
+    "record_id": "428985cd-7f87-40fe-871b-d6241d89149f",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Cash genera te d from op erations",
+    "value_1": "8,083,040,218",
+    "value_2": "5,254,374,643"
+  },
+  {
+    "record_id": "0e2c3fcc-96ed-41b3-8730-ea08f41238f5",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Finance cost s paid",
+    "value_1": "(81,075,218)",
+    "value_2": "(259,502,223)"
+  },
+  {
+    "record_id": "76eea999-d2c9-4e94-a63a-d28e32c192aa",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Taxes and lev y paid",
+    "value_1": "(657,919,131)",
+    "value_2": "(471,522,035)"
+  },
+  {
+    "record_id": "a42c0ef3-bf25-4160-a1f0-c4bb52304b12",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Long term ad v ances",
+    "value_1": "(3,145,248)",
+    "value_2": "(7,504,849)"
+  },
+  {
+    "record_id": "a579e04d-2cfc-4c52-b42b-7771d950bee7",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Settlement of d erivative financial instr uments",
+    "value_1": "(1,461,010)",
+    "value_2": "20,945,148"
+  },
+  {
+    "record_id": "0d70bbb7-3be9-47e0-b64a-c74ab2323cdc",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Net cash gen e rated from operating a ctivities",
+    "value_1": "7,339,439,611",
+    "value_2": "4,536,790,684"
+  },
+  {
+    "record_id": "15313e92-33da-4eed-a033-30a1a6b996bf",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "INVESTING A CT IVITIES"
+  },
+  {
+    "record_id": "c90dc778-6965-482c-9510-0d0c171c3b6e",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Purchase of p r operty and equipment",
+    "value_1": "(738,594,447)",
+    "value_2": "(680,015,394)"
+  },
+  {
+    "record_id": "c4ab2233-143c-4647-814f-70cd2a471b0f",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Expenditure o n internally generated in tangibles",
+    "value_1": "(197,580,960)",
+    "value_2": "(104,949,930)"
+  },
+  {
+    "record_id": "ea83c474-16fc-4742-a06e-ee54ebb0dd30",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Sale proceed s from disp osal of prope rty and equipment 6.",
+    "value_1": "1.4",
+    "value_2": "71,108,683",
+    "value_3": "46,938,674"
+  },
+  {
+    "record_id": "211e248f-a4a1-4946-9979-a49c344ca088",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Short term in ve stments - net",
+    "value_1": "(1,702,838,511)",
+    "value_2": "(1,461,570,905)"
+  },
+  {
+    "record_id": "5dd4365c-160e-4e20-a72a-5b383b8c191c",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "(Increase) / de crease in long term inv estment",
+    "value_1": "(3,430,208,761)",
+    "value_2": "3,176"
+  },
+  {
+    "record_id": "8046e400-8905-4a6f-a78b-f3d889faf26b",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Profit receive d on deposi t accounts",
+    "value_1": "69,065,394",
+    "value_2": "73,186,930"
+  },
+  {
+    "record_id": "c77c4074-2cfc-4031-9ef0-753989f03412",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Profit receive d on short t erm investme nts",
+    "value_1": "7,087,562",
+    "value_2": "46,766,951"
+  },
+  {
+    "record_id": "4a06fc48-62c9-4382-9966-77bee3ed2e78",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Interest recei ve d on loan to subsidiari es and associated undertakings",
+    "value_1": "71,447,141",
+    "value_2": "118,002,339"
+  },
+  {
+    "record_id": "1c1ea7f5-f89b-41ff-9e65-63c20eb4c5f4",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Statement of Cash Flows (Unconsolidated)",
+    "line_item": "Net cash use d in investi ng activities",
+    "value_1": "(5,850,513,899)",
+    "value_2": "(1,961,638,159)"
+  },
+  {
+    "record_id": "72901a28-1686-4373-889f-625664213d18",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "As at Decemb er 31, 20",
+    "value_1": "25"
+  },
+  {
+    "record_id": "0d58fc49-1d07-423a-b29b-e78015ac60f2",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "ASSETS Note",
+    "n": "2025",
+    "value_2": "2024"
+  },
+  {
+    "record_id": "c8623cae-e8e8-4c2a-9852-70353f4fd431",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Non-current assets"
+  },
+  {
+    "record_id": "18295a82-f153-43dc-aad1-8225aa5c3447",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Property and equipment",
+    "Financial Positio": "7",
+    "n": "4,222,593,228",
+    "value_3": "3,654,816,354"
+  },
+  {
+    "record_id": "9a6d644e-74e9-4613-b6bf-34064541f119",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Intangibles",
+    "Financial Positio": "8",
+    "n": "11,991,792,090",
+    "value_3": "9,881,435,504"
+  },
+  {
+    "record_id": "ee4c2175-9eb8-4b80-82e0-e1a196939120",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Long term investments",
+    "Financial Positio": "9",
+    "n": "157,383,405",
+    "value_3": "101,076,560"
+  },
+  {
+    "record_id": "f0937ebf-8ac5-4e31-ae9c-9e0bd918f4cd",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Investment in associates",
+    "Financial Positio": "10",
+    "n": "89,359,651",
+    "value_3": "162,194,362"
+  },
+  {
+    "record_id": "744a0407-121c-47bc-976f-9b274a5af6cf",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Right-of-use asset",
+    "Financial Positio": "11",
+    "n": "1,149,418,066",
+    "value_3": "419,075,401"
+  },
+  {
+    "record_id": "e9ee1222-8f80-43aa-ba3a-26e9beaab2a3",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Long term loans",
+    "Financial Positio": "12",
+    "n": "565,933,316",
+    "value_3": "613,818,425"
+  },
+  {
+    "record_id": "fd012dba-d0d5-44a2-af0c-9ae755cf2cba",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Deferred employee benefits",
+    "Financial Positio": "13",
+    "n": "156,902,648",
+    "value_3": "203,253,649"
+  },
+  {
+    "record_id": "93f58806-af06-4087-9d5d-c4cdc5f215e8",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Long term receivable",
+    "Financial Positio": "14",
+    "n": "244,727,720",
+    "value_3": "569,948,187"
+  },
+  {
+    "record_id": "b68ac83e-1bfe-4938-a28c-5d5288300671",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Long term deposits",
+    "Financial Positio": "15",
+    "n": "655,209,757",
+    "value_3": "485,584,447"
+  },
+  {
+    "record_id": "debd88f8-7560-4cb2-8733-78e310b645ee",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "",
+    "n": "19,233,319,881",
+    "value_2": "16,091,202,889"
+  },
+  {
+    "record_id": "f94cb463-2934-48b8-9204-0b1e50e83d96",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Current assets"
+  },
+  {
+    "record_id": "bd596fb5-72af-48f5-9ae6-62caf9961947",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Contract assets",
+    "Financial Positio": "16",
+    "n": "13,979,755,610",
+    "value_3": "9,453,109,283"
+  },
+  {
+    "record_id": "a2275f03-30ae-4be9-baf2-9cb59d494562",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Trade debts",
+    "Financial Positio": "17",
+    "n": "17,575,804,426",
+    "value_3": "17,570,516,867"
+  },
+  {
+    "record_id": "904f9b8f-be28-4c6d-9df2-56a3e8bec4f0",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Current portion of long term receivable",
+    "Financial Positio": "14",
+    "n": "427,670,427",
+    "value_3": "361,980,429"
+  },
+  {
+    "record_id": "57eea523-f9e6-4825-b059-5531fc10f257",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Loans, advances and other receivables",
+    "Financial Positio": "18",
+    "n": "2,216,118,998",
+    "value_3": "1,295,142,207"
+  },
+  {
+    "record_id": "df94947c-0573-46d5-8211-7166088abc8b",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Trade deposits and short te rm prepayment s",
+    "Financial Positio": "19",
+    "n": "2,287,618,430",
+    "value_3": "1,443,037,626"
+  },
+  {
+    "record_id": "b62b4d97-c07a-4e09-92d6-0aefdd2e4355",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Short term investments",
+    "Financial Positio": "20",
+    "n": "5,441,665,232",
+    "value_3": "2,941,777,167"
+  },
+  {
+    "record_id": "6ced9132-76b4-4e21-b609-b4312ac98893",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Income tax refunds due fro m governments",
+    "n": "721,298,512",
+    "value_2": "483,693,293"
+  },
+  {
+    "record_id": "c913f486-9dc2-4371-b376-2c4f36a6c6c0",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Current portion of deferred employee benefi ts",
+    "n": "89,612,845",
+    "value_2": "86,166,964"
+  },
+  {
+    "record_id": "ddc2fabe-90b7-4f77-aca2-6af89de93a32",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Derivative financial instrum ents -",
+    "value_1": "10,986,607"
+  },
+  {
+    "record_id": "e6d4a3d0-2161-41ee-b76b-eda007041021",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Cash and bank balances",
+    "Financial Positio": "21",
+    "n": "13,504,721,300",
+    "value_3": "7,820,717,667"
+  },
+  {
+    "record_id": "214fc9ee-5380-44c4-a698-e5f22f41b511",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "",
+    "n": "56,255,252,387",
+    "value_2": "41,456,141,503"
+  },
+  {
+    "record_id": "04cf17bb-c16d-49a7-9e11-ade9771f66fd",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "TOTAL ASSETS",
+    "n": "75,488,572,268",
+    "value_2": "57,547,344,392"
+  },
+  {
+    "record_id": "edec49e6-045c-459b-8f48-292a061597f7",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "EQUITY AND LIABILITIES"
+  },
+  {
+    "record_id": "a5df68d2-8970-4aba-9649-4b8f387a4e11",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Share capital and reserves"
+  },
+  {
+    "record_id": "3dd9ccd7-4e47-4c66-9b9b-50291da80bc9",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Authorized share capital"
+  },
+  {
+    "record_id": "9a044f0a-3b35-4712-bd31-de790f0f005c",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "2,000,000,000 (2024: 2,000,0 00,000) ordinar y shares of"
+  },
+  {
+    "record_id": "568540f8-5072-4f67-98d6-c7cf646815c8",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Rs 2 each (2024: Rs 2 each)",
+    "n": "4,000,000,000",
+    "value_2": "4,000,000,000"
+  },
+  {
+    "record_id": "45d8c5c4-b69f-4db7-a956-6d9b79323c32",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Issued, subscribed and paid up share capit al",
+    "Financial Positio": "22",
+    "n": "2,946,808,869",
+    "value_3": "2,929,861,489"
+  },
+  {
+    "record_id": "b1e347ff-8554-4d9d-8921-63ce00a011c6",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Capital reserves",
+    "Financial Positio": "23",
+    "n": "9,356,084,401",
+    "value_3": "8,668,675,976"
+  },
+  {
+    "record_id": "a9cfe0f1-4fcf-4ced-851e-14a6ca1be722",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Revenue reserve - unappro priated profit",
+    "n": "36,274,230,894",
+    "value_2": "27,129,935,811"
+  },
+  {
+    "record_id": "34d5f90a-a22f-4641-80b0-971572ae9fb6",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "",
+    "n": "48,577,124,164",
+    "value_2": "38,728,473,276"
+  },
+  {
+    "record_id": "1923f13f-77a4-49d6-8209-ef1fe180518d",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Non-controlling interest",
+    "n": "1,698,353",
+    "value_2": "2,192,380"
+  },
+  {
+    "record_id": "870a2dc1-ce67-4e59-bebe-d1ed54d04d28",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "",
+    "n": "48,578,822,517",
+    "value_2": "38,730,665,656"
+  },
+  {
+    "record_id": "8092aa05-89eb-42ad-b53b-d21de9d5352d",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Non-current liabilities"
+  },
+  {
+    "record_id": "c8ebf1eb-e241-40f1-bd39-3174c8d799ac",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Long term advances",
+    "Financial Positio": "24",
+    "n": "6,302,660",
+    "value_3": "14,754,443"
+  },
+  {
+    "record_id": "36992aa5-a2cd-4c1e-97ee-0b6d17a0325b",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Lease liabilities",
+    "Financial Positio": "25",
+    "n": "1,076,394,050",
+    "value_3": "344,483,686"
+  },
+  {
+    "record_id": "762758da-e4ca-409f-9737-ad70ff07d7bd",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Other long term liability - un secured",
+    "Financial Positio": "26",
+    "n": "428,305,444",
+    "value_3": "1,184,866,510"
+  },
+  {
+    "record_id": "8f5dd4da-49ad-4cd4-b396-11323123d7a0",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Deferred taxation - net",
+    "Financial Positio": "41",
+    "n": "1,573,433",
+    "value_3": "83,618,990"
+  },
+  {
+    "record_id": "37fbf713-c620-4ef6-9f8e-793caad736ad",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Contract liabilities -",
+    "n": "29",
+    "value_2": "2,848,186,391"
+  },
+  {
+    "record_id": "9d80c5e9-3975-4962-80a0-f9cbe226fcbf",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Retirement benefits",
+    "Financial Positio": "27",
+    "n": "1,556,579,442",
+    "value_3": "675,541,301"
+  },
+  {
+    "record_id": "4370defb-28c8-40ad-9cef-ddcbc3a699fd",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "",
+    "n": "5,917,341,420",
+    "value_2": "2,303,264,930"
+  },
+  {
+    "record_id": "4f630a48-7b00-488f-bc77-3e94f8c189aa",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Current liabilities"
+  },
+  {
+    "record_id": "428c3efc-1dd5-4c87-96f4-4e1ab4732f5d",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Trade and other payables",
+    "Financial Positio": "28",
+    "n": "10,709,428,067",
+    "value_3": "8,715,514,879"
+  },
+  {
+    "record_id": "91da00f9-bcef-40bc-b9c0-1c747d01e215",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Provision for taxation",
+    "Financial Positio": "41",
+    "n": "598,985,626",
+    "value_3": "307,963,940"
+  },
+  {
+    "record_id": "dea6d3c1-5efa-4148-b3d5-56fb523962a1",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Unclaimed dividend",
+    "n": "37,698,807",
+    "value_2": "30,322,411"
+  },
+  {
+    "record_id": "ddea8a49-8586-4b90-ac96-5e3e96151400",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Contract liabilities - current portion",
+    "Financial Positio": "29",
+    "n": "2,698,265,644",
+    "value_3": "3,875,428,986"
+  },
+  {
+    "record_id": "fad2d38b-434f-409b-873c-0acae2bf6cbd",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Short term borrowings from financial institut ions - secur ed 30",
+    "n": "5,956,002,054",
+    "value_2": "2,684,547,884"
+  },
+  {
+    "record_id": "8d7cf748-fef1-4650-b35a-437913c861df",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Derivative financial instrum ents -",
+    "value_1": "1,461,010"
+  },
+  {
+    "record_id": "56287a64-7679-4329-aac3-f52ba37c1f8a",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Current portion of long term advances",
+    "n": "2,028,020",
+    "value_2": "5,171,459"
+  },
+  {
+    "record_id": "46d1fdf9-9a59-420a-88cb-413b3e3f6bc1",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Current portion of lease liab ilities",
+    "n": "231,651,227",
+    "value_2": "174,362,132"
+  },
+  {
+    "record_id": "a422ee35-3c47-442e-a449-8f5d78bcad00",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "Current portion of other lon g term liability - unsecured",
+    "Financial Positio": "26",
+    "n": "758,348,886",
+    "value_3": "718,641,105"
+  },
+  {
+    "record_id": "c14419ef-bb29-403b-9d0d-55de7cda5e86",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "",
+    "n": "20,992,408,331",
+    "value_2": "16,513,413,806"
+  },
+  {
+    "record_id": "c6ed561c-1023-4479-a909-fd59a1fb10c8",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "TOTAL EQUITY AND LIABILITIE S",
+    "n": "75,488,572,268",
+    "value_2": "57,547,344,392"
+  },
+  {
+    "record_id": "0f21def7-b8d8-4b76-84bc-ff2894eba7cb",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "CONTINGENCIES AND COM MITMENTS",
+    "value_1": "31"
+  },
+  {
+    "record_id": "a27a7034-b034-4950-9cdf-8807654fb7eb",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "The annexed notes 1 to 55 f orm an integral part of thes e consolidated financial statement s."
+  },
+  {
+    "record_id": "e60ceb94-b2a5-4aa3-a00e-80622d6f65c0",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Financial Position",
+    "line_item": "(CHAIRMAN) (CHIEF E XECUTIVE OFFICER) (CHIEF FI NANCIAL OFFIC"
+  },
+  {
+    "record_id": "7906de15-7250-44d4-b37a-1db279f606c4",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "For the Y ear ended December 31, 20",
+    "value_1": "25"
+  },
+  {
+    "record_id": "b4638470-9ec1-416b-b9c7-08c608cdfc8f",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "N ote",
+    "value_1": "2025",
+    "value_2": "2024"
+  },
+  {
+    "record_id": "d5d573ef-5e62-44dd-be90-aebe5af9f774",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Revenue from co ntracts with custome rs - net",
+    "Loss": "32",
+    "value_2": "80,391,884,594",
+    "value_3": "67,473,021,160"
+  },
+  {
+    "record_id": "24bc3fc1-edf6-4f31-ba6d-94512412b660",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Cost of revenue",
+    "Loss": "33",
+    "value_2": "(57,982,619,705)",
+    "value_3": "(51,315,319,855)"
+  },
+  {
+    "record_id": "3898785e-c68e-4298-ab18-1f8d6e68e70e",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Gross profit",
+    "value_1": "22,409,264,889",
+    "value_2": "16,157,701,305"
+  },
+  {
+    "record_id": "049d3b02-30a2-479c-a2bf-96d10338cb09",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Selling and distri bution expenses",
+    "Loss": "34",
+    "value_2": "(3,097,396,064)",
+    "value_3": "(2,482,298,867)"
+  },
+  {
+    "record_id": "7ec082c0-bc7c-4fd9-9a25-3806f5ac44f2",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Administrative e xpenses",
+    "Loss": "35",
+    "value_2": "(6,227,820,256)",
+    "value_3": "(4,820,394,646)"
+  },
+  {
+    "record_id": "98653fd6-22e4-44c3-9b72-ecc2ce4948da",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Research & deve lopment expenses",
+    "Loss": "36",
+    "value_2": "(82,316,961)",
+    "value_3": "(92,264,918)"
+  },
+  {
+    "record_id": "55262281-b0e1-47d6-8bce-2bf0eca05819",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Impairment loss es on financial assets",
+    "Loss": "37",
+    "value_2": "(971,487,668)",
+    "value_3": "(485,686,404)"
+  },
+  {
+    "record_id": "5a7443db-5c5b-49fb-a245-dd2d7f80b5f6",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Other operating expenses",
+    "Loss": "38",
+    "value_2": "(23,906,244)",
+    "value_3": "(5,083,691)"
+  },
+  {
+    "record_id": "2604f846-592f-488e-b046-5cdb01d81d23",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "",
+    "value_1": "(10,402,927,193)",
+    "value_2": "(7,885,728,526)"
+  },
+  {
+    "record_id": "7f6e47df-f39d-48de-9061-fe7cc69903f3",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Operating profit",
+    "value_1": "12,006,337,696",
+    "value_2": "8,271,972,779"
+  },
+  {
+    "record_id": "a29c0aba-b90b-4c00-af7b-ed6b42a5e281",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Other income",
+    "Loss": "39",
+    "value_2": "852,223,165",
+    "value_3": "603,556,045"
+  },
+  {
+    "record_id": "fb9691e8-f414-4a1c-9c1b-151b7f4d5e79",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Share of loss fro m associates",
+    "Loss": "10",
+    "value_2": "(72,858,438)",
+    "value_3": "(118,973,681)"
+  },
+  {
+    "record_id": "fee42b91-8402-4a83-b50e-7f0178d45e2e",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Finance costs",
+    "Loss": "40",
+    "value_2": "(337,450,216)",
+    "value_3": "(465,258,660)"
+  },
+  {
+    "record_id": "5b0fb22c-97d6-4c09-b17b-ecf48b730420",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Profit before tax ation and levy",
+    "value_1": "12,448,252,207",
+    "value_2": "8,291,296,483"
+  },
+  {
+    "record_id": "a60f8ef9-0853-4ef2-ae8b-b53bacc7fd44",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Levy",
+    "Loss": "41",
+    "value_2": "(821,342,898)",
+    "value_3": "(474,934,619)"
+  },
+  {
+    "record_id": "e14a184d-30b7-4cf3-9c49-59a545887c3a",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Profit before tax ation",
+    "value_1": "11,626,909,309",
+    "value_2": "7,816,361,864"
+  },
+  {
+    "record_id": "6852eda4-6606-4976-a1d2-0258b781751d",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Taxation",
+    "Loss": "41",
+    "value_2": "(586,325,375)",
+    "value_3": "(356,349,091)"
+  },
+  {
+    "record_id": "913b3f85-e93e-4da1-8771-1633a0dda084",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Profit for the yea r",
+    "value_1": "11,040,583,934",
+    "value_2": "7,460,012,773"
+  },
+  {
+    "record_id": "047240e1-a011-479f-a1bc-d162a0a3c7e6",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Attributable to:"
+  },
+  {
+    "record_id": "b05db75c-d965-4ac7-81f9-88bb30809ec4",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Equity holders o f the parent",
+    "value_1": "11,041,077,961",
+    "value_2": "7,460,267,547"
+  },
+  {
+    "record_id": "7cb1136e-269d-48da-b974-cb0de308f8da",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Non-controlling interest",
+    "value_1": "(494,027)",
+    "value_2": "(254,774)"
+  },
+  {
+    "record_id": "cfd327c2-3255-48c1-8c43-28d6017be73c",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "",
+    "value_1": "11,040,583,934",
+    "value_2": "7,460,012,773"
+  },
+  {
+    "record_id": "e2beba87-7adc-42a3-89d7-101238fe3097",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Earnings per sha re (Restated)"
+  },
+  {
+    "record_id": "4b60ad51-c6e2-4c14-8690-902f9e616382",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Basic earnings p er share",
+    "Loss": "46",
+    "value_2": "7.52",
+    "value_3": "5.11"
+  },
+  {
+    "record_id": "ebb20458-eeed-4ceb-92c4-533533aceaaf",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "Diluted earnings per share",
+    "Loss": "46",
+    "value_2": "7.44",
+    "value_3": "5.07"
+  },
+  {
+    "record_id": "3670e0ef-2bb5-48ea-8f76-68b88c8bd780",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "The annexed not es 1 to 55 form an inte gral part of these consolidated fi nancial statemen ts."
+  },
+  {
+    "record_id": "e63eb0bf-571d-4d2f-b826-a3e50b6b386d",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Profit or Loss",
+    "line_item": "CHAIRMAN) (CHIEF EXECUTIVE OFFICER ) (CHIEF FIN ANCIAL OFFICE"
+  },
+  {
+    "record_id": "bbadd451-2d31-4702-b94d-4cba4435f917",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Comprehensive Income",
+    "line_item": "For the Yea r En ded Dece mb er 31, 2025",
+    "Income": "2025",
+    "value_2": "2024"
+  },
+  {
+    "record_id": "ddb0b2d6-0ae9-47f5-93a0-0d6b6cdf8b3e",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Comprehensive Income",
+    "line_item": "Profit for the year",
+    "Income": "11,040,583,934",
+    "value_2": "7,460,012,773"
+  },
+  {
+    "record_id": "27b834fc-2952-46f2-a9d1-13e1f2700744",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Comprehensive Income",
+    "line_item": "Items that will not be reclassifi ed subsequently to profit or loss:"
+  },
+  {
+    "record_id": "63254bc0-3875-4938-8836-e732f3ebc1b7",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Comprehensive Income",
+    "line_item": "Remeasurement (los s) / gain on retirement be nefit liab ility",
+    "Income": "(146,404,108)",
+    "value_2": "76,550,594"
+  },
+  {
+    "record_id": "f6e1fb25-e11b-48f6-94ff-6a95a295bf89",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Comprehensive Income",
+    "line_item": "Tax effect of remeas urements on retirement be nefit liab ility -",
+    "value_1": "(9,055,165)"
+  },
+  {
+    "record_id": "24721c79-1bd6-4ed2-b68b-804abe0b5e56",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Comprehensive Income",
+    "line_item": "Share of other comp rehensive income of assoc iates",
+    "Income": "23,131",
+    "value_2": "3,324,159"
+  },
+  {
+    "record_id": "23968852-cda9-4062-bc8a-ae3073c143e1",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Comprehensive Income",
+    "line_item": "Unrealized gain on re valuation of investments a t fair val ue"
+  },
+  {
+    "record_id": "a3585432-7346-44ca-b18c-1f7841e59db8",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Comprehensive Income",
+    "line_item": "through other compr ehensive income 9.2.1 -",
+    "value_1": "17,350,163"
+  },
+  {
+    "record_id": "c4cc7491-197f-4a9c-8378-e8ae3b74ab8c",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Comprehensive Income",
+    "line_item": "",
+    "Income": "(138,085,979)",
+    "value_2": "79,874,753"
+  },
+  {
+    "record_id": "ffcbd8e2-98c4-4a1c-bb89-6a5d60d191e3",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Comprehensive Income",
+    "line_item": "Items that may be re classified subsequently to profit or loss:"
+  },
+  {
+    "record_id": "c7d1f339-0d1d-4882-80c8-dc278d55148e",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Comprehensive Income",
+    "line_item": "Exchange differences on trans lation of foreign o peration s",
+    "Income": "(257,237,439)",
+    "value_2": "(195,552,816)"
+  },
+  {
+    "record_id": "4626f1b2-958e-4941-95c4-59fb17723d6c",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Comprehensive Income",
+    "line_item": "Total comprehensiv e income for the year",
+    "Income": "10,645,260,516",
+    "value_2": "7,344,334,710"
+  },
+  {
+    "record_id": "ae18ef72-9422-4270-a2a4-fd25ca810a5a",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Comprehensive Income",
+    "line_item": "Attributable to:"
+  },
+  {
+    "record_id": "d9c0bd05-94f5-4207-a471-13242c2fc879",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Comprehensive Income",
+    "line_item": "Equity holders of the parent",
+    "Income": "10,645,754,543",
+    "value_2": "7,344,589,484"
+  },
+  {
+    "record_id": "ed5a1a64-113e-4940-a68d-be22cc99deeb",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Comprehensive Income",
+    "line_item": "Non-controlling inter est",
+    "Income": "(494,027)",
+    "value_2": "(254,774)"
+  },
+  {
+    "record_id": "f2b5bb4d-08cf-49bd-9981-c374e3964c71",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Comprehensive Income",
+    "line_item": "",
+    "Income": "10,645,260,516",
+    "value_2": "7,344,334,710"
+  },
+  {
+    "record_id": "9117c355-8848-42ec-85b3-7453b438b7d5",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Comprehensive Income",
+    "line_item": "he annexed notes 1 t o 55 form an integral part of these consolidated financial statemen ts."
+  },
+  {
+    "record_id": "40dc6bdf-bb07-421c-9186-7a2b188cd4f8",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "For t he Ye ar En de\nIss\nsubs d D\nued,\ncribed ecemb\nCap er 31, 2025\nital reserves Revenue\nreserve Total equity\nattributable\nto Non"
+  },
+  {
+    "record_id": "a2f5c405-4c86-41df-9ded-517d81e7526c",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "and p\nsh\nca aid-up\nare\npital E\nShare c\npremium Foreign\nmployee currency\nompen- translation\nsation reserve\nreserve Un-\nappropriated\nprofit shareholders c\nof Holding\nCompany ontrolling\ninterest Total equity"
+  },
+  {
+    "record_id": "a88576b5-6af9-4d91-8848-dd850d92aa38",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "Balances as o n 01 January 20 507,516,180 2,664,151,531",
+    "ta": "24",
+    "tem": "2,914",
+    "ent of": ",213,989",
+    "Changes i": "4,904,476,301",
+    "n Equ": "21,338,813,911",
+    "ity": "32,329,171,912",
+    "value_7": "2,447,154",
+    "value_8": "32,331,619,066"
+  },
+  {
+    "record_id": "0d329eec-cfe8-404a-9925-385ed666854b",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "Profit for the y ear - - - -",
+    "n Equ": "7,460,267,547",
+    "ity": "7,460,267,547",
+    "value_3": "(254,774)",
+    "value_4": "7,460,012,773"
+  },
+  {
+    "record_id": "48ea8433-03c7-47d3-a883-d004e92c9655",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "Other compre hen sive income - - - (195,552,816) -",
+    "ity": "79,874,753",
+    "value_2": "(115,678,063)",
+    "value_3": "(115,678,063)"
+  },
+  {
+    "record_id": "81c035b2-5efb-4e4a-8e24-ea4d2cc6e17d",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "Total compre hens ive income for the year - - - (195,552,816)",
+    "n Equ": "7,540,142,300",
+    "ity": "7,344,589,484",
+    "value_3": "(254,774)",
+    "value_4": "7,344,334,710"
+  },
+  {
+    "record_id": "ff78e419-0afc-4f70-9cea-f077bc2507f7",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "Transactions with owners"
+  },
+  {
+    "record_id": "f263c474-2832-403b-9343-ea102fbc5e10",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "Final dividend for t he year end ed 31 - - - - -",
+    "ity": "(1,749,020,400)",
+    "value_2": "(1,749,020,400)",
+    "value_3": "(1,749,020,400)"
+  },
+  {
+    "record_id": "80d1c41e-8bdd-4756-9b44-012217835c3b",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "December 20 23 at the rate of Rs 6 per"
+  },
+  {
+    "record_id": "91902132-5d15-42bf-931d-c5766fa01cca",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "share (pre spl it)"
+  },
+  {
+    "record_id": "a2a80f29-5b16-445b-9765-52b4ea658f89",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "Exercise of sh are o ptions 529,499,914 (1 88,017,344) - - -",
+    "n Equ": "15",
+    "ity": ",647,500",
+    "value_3": "357,130,070",
+    "value_4": "357,130,070"
+  },
+  {
+    "record_id": "6e3311b5-772e-4bdd-a69d-02845213a685",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "Share based paym ents - - 446,602,210 - - -",
+    "value_1": "446,602,210",
+    "value_2": "446,602,210"
+  },
+  {
+    "record_id": "9dc4edbf-4f25-4839-83f5-c76cc37f5b47",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "529,499,914 2 58,584,866 - -",
+    "Changes i": "15",
+    "n Equ": ",647,500",
+    "ity": "(1,749,020,400)",
+    "value_4": "(945,288,120)",
+    "value_5": "(945,288,120)"
+  },
+  {
+    "record_id": "5710087a-8bc7-40cd-951f-90833ec48708",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "Balances as o n 31 December 766,101,046 2,468,598,715",
+    "ta": "2024",
+    "tem": "2,929",
+    "ent of": ",861,489",
+    "Changes i": "5,433,976,215",
+    "n Equ": "27,129,935,811",
+    "ity": "38,728,473,276",
+    "value_7": "2,192,380",
+    "value_8": "38,730,665,656"
+  },
+  {
+    "record_id": "3091ee15-bbb7-4d32-bd2f-baa664a55f19",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "Profit for the y ear - - - -",
+    "n Equ": "11,041,077,961",
+    "ity": "11,041,077,961",
+    "value_3": "(494,027)",
+    "value_4": "11,040,583,934"
+  },
+  {
+    "record_id": "ca07b9e7-7c3b-43cd-bdb8-0726ece8ab90",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "Other compre hen sive income - - - (257,237,439) -",
+    "ity": "(138,085,979)",
+    "value_2": "(395,323,418)",
+    "value_3": "(395,323,418)"
+  },
+  {
+    "record_id": "577bac7a-7987-4609-a18d-d84293cb5316",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "Total compre hens ive income for the year - - - (257,237,439)",
+    "n Equ": "10,902,991,982",
+    "ity": "10,645,754,543",
+    "value_3": "(494,027)",
+    "value_4": "10,645,260,516"
+  },
+  {
+    "record_id": "025ad9d2-4f85-437b-b068-3b797ca53567",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "Transactions with owners"
+  },
+  {
+    "record_id": "8be41e88-42fd-4866-9ef0-a86c46b091c5",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "Final dividend for t he year end ed 31"
+  },
+  {
+    "record_id": "483b3b51-9e89-4309-a3b3-1cb9a56f6575",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "December 20 24 at the rate of Rs 6 per - - - - -",
+    "ity": "(1,758,696,899)",
+    "value_2": "(1,758,696,899)",
+    "value_3": "(1,758,696,899)"
+  },
+  {
+    "record_id": "9840597c-0d1d-41ba-9f5a-eac8a9580370",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "share (pre spl it)"
+  },
+  {
+    "record_id": "f37358a8-3644-43dd-9cb5-66b9c3cf9285",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "Exercise of sh are o ptions 864,672,784 (3 03,815,014) - - -",
+    "n Equ": "16,",
+    "ity": "947,380",
+    "value_3": "577,805,150",
+    "value_4": "577,805,150"
+  },
+  {
+    "record_id": "2fbf65b5-cd8e-4fe0-b1f2-1228598a0b6f",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "Share based paym ents - - 3 83,788,094 - - -",
+    "value_1": "383,788,094",
+    "value_2": "383,788,094"
+  },
+  {
+    "record_id": "ac1a858b-e909-49ea-aaaf-f134130c0b24",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "79,973,080 - -",
+    "ent of": "16,",
+    "Changes i": "947,380",
+    "n Equ": "864,672,784",
+    "ity": "(1,758,696,899)",
+    "value_5": "(797,103,655)",
+    "value_6": "(797,103,655)"
+  },
+  {
+    "record_id": "08036379-b957-4199-b5f2-1ed3053ff8da",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "Balances as a t 31 December 846,074,126 2,211,361,276",
+    "ta": "2025",
+    "tem": "2,946,",
+    "ent of": "808,869",
+    "Changes i": "6,298,648,999",
+    "n Equ": "36,274,230,894",
+    "ity": "48,577,124,164",
+    "value_7": "1,698,353",
+    "value_8": "48,578,822,517"
+  },
+  {
+    "record_id": "8bee5ff1-f29d-42e1-b6ec-09ab54270507",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Changes in Equity",
+    "line_item": "The anne xed notes 1 to 55 form an integra l part of thes e consolidated finan cial statem ents."
+  },
+  {
+    "record_id": "00808e38-fec9-4fc1-b253-0fba2f79652c",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "For the Y ear E nded D ecember 31, 2025"
+  },
+  {
+    "record_id": "152d003a-8a7b-4f18-9d69-102f5ed3ebfc",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "CASH FLOWS FRO M OPERAT ING ACTIVITIE S"
+  },
+  {
+    "record_id": "2736903a-5010-4585-8efa-57a70aa275cf",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Cash generated from oper ations",
+    "ent of Cash Flows": "47",
+    "value_2": "12,330,115,397",
+    "value_3": "5,077,422,214"
+  },
+  {
+    "record_id": "8e549cd8-d08a-4ad3-9954-312dc091ae3d",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Finance costs pa id",
+    "value_1": "(164,567,657)",
+    "value_2": "(360,443,855)"
+  },
+  {
+    "record_id": "f5604ac8-0db5-4472-837d-fdc48ec8fcaf",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Taxes and levy p aid",
+    "value_1": "(1,440,485,863)",
+    "value_2": "(922,829,429)"
+  },
+  {
+    "record_id": "e7b73824-b957-4583-b2af-74eec2a8c388",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Retirement bene fits",
+    "value_1": "(170,580,701)",
+    "value_2": "(12,636,829)"
+  },
+  {
+    "record_id": "65512e8c-f8a7-4385-84e6-5e47369af24d",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "(Decrease) / inc rease in lo ng term adva nces",
+    "value_1": "(11,595,222)",
+    "value_2": "7,249,594"
+  },
+  {
+    "record_id": "d6b0f38c-de87-4f64-af77-4db2e72ad2ae",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Settlement of de rivative fin ancial instrum ents",
+    "value_1": "(1,461,010)",
+    "value_2": "20,945,148"
+  },
+  {
+    "record_id": "b7b77f67-2a38-4660-bf1a-2c5d3e8f49c3",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Receipts against long term receivables",
+    "value_1": "335,583,731",
+    "value_2": "307,707,758"
+  },
+  {
+    "record_id": "df53f4cb-e20a-4dfc-9abb-de420f66117f",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "",
+    "value_1": "(1,453,106,722)",
+    "value_2": "(960,007,613)"
+  },
+  {
+    "record_id": "09ac0c5e-48ac-41e3-8b07-a807d6ccd6da",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Cash flows from operating activities",
+    "value_1": "10,877,008,675",
+    "value_2": "4,117,414,601"
+  },
+  {
+    "record_id": "d66c26b7-957d-4426-acc1-58e1a8d36349",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "CASH FLOWS FRO M INVESTI NG ACTIVITIE S"
+  },
+  {
+    "record_id": "13e308ca-905e-4552-a8b9-83af3cb6b6b9",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Purchase of prop erty and e quipment",
+    "value_1": "(914,804,935)",
+    "value_2": "(888,802,624)"
+  },
+  {
+    "record_id": "ce10d932-7913-4eb2-b7de-c9b1915c4663",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Acquisition of su bsidiary -",
+    "value_1": "(2,090,271,341)"
+  },
+  {
+    "record_id": "2a345ac2-cb8d-4124-a5e2-2da7658424ee",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Dividend receipt from asso ciates -",
+    "value_1": "5,028,878"
+  },
+  {
+    "record_id": "1967d592-b8c9-4ccb-b344-5561e2890819",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Purchase / devel opment of intangibles",
+    "value_1": "(1,003,046,939)",
+    "value_2": "(1,135,777,989)"
+  },
+  {
+    "record_id": "60f49e24-c136-4163-845f-e9c922cf72a7",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Sale proceeds fr om dispos al of property and equipment",
+    "value_1": "81,002,915",
+    "value_2": "46,938,674"
+  },
+  {
+    "record_id": "c9ecb69c-dc5a-41ca-959b-567703fb6a82",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Short term invest ments - n et",
+    "value_1": "(2,174,605,118)",
+    "value_2": "(1,461,570,905)"
+  },
+  {
+    "record_id": "197f096c-cf63-4f40-945c-f27a476384e7",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Long term invest ment - net -",
+    "value_1": "(25,242)"
+  },
+  {
+    "record_id": "c9d366fd-ecc7-4c67-bcb0-e93aa2989826",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Profit received on deposit a ccounts",
+    "value_1": "84,596,108",
+    "value_2": "115,042,604"
+  },
+  {
+    "record_id": "6c5d6c9e-9f76-4aa6-b131-1e071aec6751",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Profit received on short ter m investments",
+    "value_1": "39,648,013",
+    "value_2": "47,580,632"
+  },
+  {
+    "record_id": "43a15b77-143f-4b28-835b-0335467f7ebe",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Interest received on loan to associated u ndertakings -",
+    "value_1": "5,997,212"
+  },
+  {
+    "record_id": "e73cdba1-7746-43dd-aec9-0287c775b748",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Net cash used in investing activities",
+    "value_1": "(5,977,506,539)",
+    "value_2": "(3,265,563,518)"
+  },
+  {
+    "record_id": "09b63989-c5e8-441d-ba81-b2192602677f",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "CASH FLOWS FRO M FINANC ING ACTIVITIE S"
+  },
+  {
+    "record_id": "8defd536-5d5d-4189-ba34-87656322d314",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Disbursements a gainst sho rt term borrow ings",
+    "value_1": "11,375,624,666",
+    "value_2": "8,178,586,017"
+  },
+  {
+    "record_id": "31d8b578-a477-4516-9041-3075e610488e",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Repayment of sh ort term b orrowings",
+    "value_1": "(10,639,680,895)",
+    "value_2": "(9,017,786,770)"
+  },
+  {
+    "record_id": "fb727baf-b1fd-46c6-ac98-feef1b38f566",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Proceeds from ex ercise of s hare options",
+    "value_1": "577,805,150",
+    "value_2": "357,130,070"
+  },
+  {
+    "record_id": "17599203-6593-4c52-90c1-a56aa97ee6af",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Payments in resp ect of leas es",
+    "value_1": "(251,856,115)",
+    "value_2": "(257,561,444)"
+  },
+  {
+    "record_id": "6251661e-3ccc-471c-bdf9-03aadc87018a",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Dividend paid",
+    "value_1": "(1,751,320,503)",
+    "value_2": "(1,737,357,396)"
+  },
+  {
+    "record_id": "4c2168f7-1b41-41f8-a2e7-49b810478b83",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Net cash used in financing activities",
+    "value_1": "(689,427,697)",
+    "value_2": "(2,476,989,523)"
+  },
+  {
+    "record_id": "1591f5da-ff75-4c9f-97d3-99ab3de62c9b",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Increase in cash and cash equivalents",
+    "value_1": "4,210,074,439",
+    "value_2": "(1,625,138,440)"
+  },
+  {
+    "record_id": "57f2f171-4630-479b-9926-e1542d77ce0b",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Net foreign exch ange differ ence",
+    "value_1": "79,073,079",
+    "value_2": "(122,025,325)"
+  },
+  {
+    "record_id": "ca57188e-bb25-4709-a2e5-f7a32463cb98",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Cash and cash e quivalents at beginning of the year",
+    "value_1": "5,513,595,454",
+    "value_2": "7,260,759,219"
+  },
+  {
+    "record_id": "ad19314d-381f-4db7-8ff6-242656f4cf53",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Cash and cash e quivalents at end of the year 48",
+    "value_1": "9,802,742,972",
+    "value_2": "5,513,595,454"
+  },
+  {
+    "record_id": "4b399f40-1f09-495b-80d8-980745713d50",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "Refer note 25 an d 42 for rec onciliation of liabilities arising from financing activities."
+  },
+  {
+    "record_id": "d4affecc-2f29-45af-ad68-8e1fde222323",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "The annexed not es 1 to 55 f orm an integr al part of these consolidated financial statements."
+  },
+  {
+    "record_id": "4160fdcb-73b0-4fda-8795-930d2957bd47",
+    "company": "Systems Limited",
+    "ticker": "SYS",
+    "fiscal_year": "2025",
+    "statement": "Consolidated Statement of Cash Flows",
+    "line_item": "CHAIRMAN) (CHIEF EXECUTIVE OFFICER) (CHIEF FI NANCIAL OFFICE"
+  }
+]
